@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "courses": "Cours",
+    "testimonials": "Témoignages",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "hero": {
+    "slogan": "Maîtrisez les Langues, Maîtrisez les Opportunités.",
+    "subtext": "Formation professionnelle en langues pour adultes et organisations à Rabat.",
+    "exploreCourses": "Découvrir les Cours",
+    "bookTrial": "Réserver un Essai Gratuit"
+  },
+  "about": {
+    "title": "Notre Philosophie",
+    "description": "Chez Atlas Lingua Academy, nous croyons que la maîtrise des langues ouvre les portes à des opportunités illimitées. Notre mission est d'aider les adultes et les professionnels à communiquer en toute confiance dans un monde globalisé. Nous combinons des méthodologies d'enseignement éprouvées avec une attention personnalisée pour assurer votre succès."
+  },
+  "courses": {
+    "title": "Nos Cours",
+    "learnMore": "En Savoir Plus",
+    "english": {
+      "name": "Anglais pour Professionnels",
+      "levels": "Débutant à Avancé",
+      "duration": "3-12 mois"
+    },
+    "french": {
+      "name": "Excellence en Français",
+      "levels": "Débutant à Avancé",
+      "duration": "3-12 mois"
+    },
+    "spanish": {
+      "name": "Maîtrise de l'Espagnol",
+      "levels": "Débutant à Avancé",
+      "duration": "3-12 mois"
+    }
+  },
+  "testimonials": {
+    "title": "Ce que Disent Nos Étudiants"
+  },
+  "blog": {
+    "title": "Dernières Réflexions",
+    "readMore": "Lire la Suite"
+  },
+  "contact": {
+    "title": "Contactez-Nous",
+    "name": "Nom",
+    "email": "Email",
+    "message": "Message",
+    "courseInterest": "Intérêt de Cours",
+    "submit": "Envoyer un Message",
+    "success": "Merci ! Nous vous recontacterons bientôt."
+  },
+  "footer": {
+    "address": "123 Avenue Hassan II, Rabat, Maroc",
+    "hours": "Lun - Sam: 9h00 - 19h00",
+    "copyright": "© 2025 Atlas Lingua Academy. Tous droits réservés."
+  }
+}

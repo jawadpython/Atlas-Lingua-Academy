@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "courses": "Courses",
+    "testimonials": "Testimonials",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "hero": {
+    "slogan": "Master Languages, Master Opportunities.",
+    "subtext": "Professional language training for adults and organizations in Rabat.",
+    "exploreCourses": "Explore Courses",
+    "bookTrial": "Book a Free Trial"
+  },
+  "about": {
+    "title": "Our Philosophy",
+    "description": "At Atlas Lingua Academy, we believe that language mastery opens doors to unlimited opportunities. Our mission is to help adults and professionals communicate confidently in a globalized world. We combine proven teaching methodologies with personalized attention to ensure your success."
+  },
+  "courses": {
+    "title": "Our Courses",
+    "learnMore": "Learn More",
+    "english": {
+      "name": "English for Professionals",
+      "levels": "Beginner to Advanced",
+      "duration": "3-12 months"
+    },
+    "french": {
+      "name": "French Excellence",
+      "levels": "Beginner to Advanced",
+      "duration": "3-12 months"
+    },
+    "spanish": {
+      "name": "Spanish Mastery",
+      "levels": "Beginner to Advanced",
+      "duration": "3-12 months"
+    }
+  },
+  "testimonials": {
+    "title": "What Our Students Say"
+  },
+  "blog": {
+    "title": "Latest Insights",
+    "readMore": "Read More"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "courseInterest": "Course Interest",
+    "submit": "Send Message",
+    "success": "Thank you! We'll get back to you soon."
+  },
+  "footer": {
+    "address": "123 Avenue Hassan II, Rabat, Morocco",
+    "hours": "Mon - Sat: 9:00 AM - 7:00 PM",
+    "copyright": "© 2025 Atlas Lingua Academy. All rights reserved."
+  }
+}
